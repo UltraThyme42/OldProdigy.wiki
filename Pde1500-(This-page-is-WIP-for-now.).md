@@ -1,1 +1,1 @@
-Pde1500 is 1.50.0 Definitive Edition, but it's open source. Google works in this version with autosaves.
+Pde1500 is 1.50.0 Definitive Edition, but it's open source. Google works in this version with autosaves. Fake Multiplayer Mode exists instead of the Real Multiplayer Mode! 
